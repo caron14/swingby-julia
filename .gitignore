@@ -1,0 +1,14 @@
+.DS_Store
+Manifest.toml
+artifacts/kernels/*.bsp
+artifacts/kernels/*.tls
+output/
+output_jupiter/
+output_pluto/
+*.png
+!docs/images/
+!docs/images/**
+*.cov
+git_history.md
+
+docs/Installation.md
