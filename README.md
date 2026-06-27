@@ -3,8 +3,6 @@
 A Julia 1.10+ package for designing and verifying interplanetary transfers in the solar system.
 It provides SPICE ephemerides, a 2D Lambert solver, numerical orbit propagation, launch window search, and patched-conic planar gravity-assist analysis.
 
-The current package version is `0.2.0`. It is incompatible with the initial velocity and segmented propagation API of `0.1.x`.
-
 ## Examples
 
 ### Earth to Jupiter: Low C3 Candidate
